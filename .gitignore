@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+backend/static_dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime files created while using the app (the seed demo images below are kept)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/road_9fc39b77.jpg
+!backend/uploads/road_2a02a64e.jpg
+backend/results/*
+!backend/results/.gitkeep
+!backend/results/detected_pot.jpg
+!backend/results/detected_road1.jpg
+!backend/results/detected_road2.jpg
+!backend/results/detected_road_9fc39b77.jpg
+!backend/results/detected_road_2a02a64e.jpg
